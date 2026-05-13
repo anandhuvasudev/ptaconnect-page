@@ -3,134 +3,257 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - PTA Connect</title>
+    <title>Privacy Policy | PTA Connect</title>
+    
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
     <style>
         :root {
-            --primary-color: #1A237E;
-            --text-color: #333333;
-            --bg-color: #F7F9FC;
-            --card-bg: #FFFFFF;
+            --primary-blue: #1A237E;
+            --secondary-blue: #3949AB;
+            --accent-color: #FF9800;
+            --text-main: #2D3748;
+            --text-muted: #718096;
+            --bg-color: #F4F7FE;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: var(--text-color);
+            font-family: 'Inter', sans-serif;
             background-color: var(--bg-color);
-            margin: 0;
-            padding: 0;
+            color: var(--text-main);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
         }
 
-        .container {
-            max-width: 800px;
-            margin: 40px auto;
-            background: var(--card-bg);
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        /* Hero Header */
+        .header {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            padding: 80px 20px 100px;
+            text-align: center;
+            color: var(--white);
         }
 
-        h1 {
-            color: var(--primary-color);
-            font-size: 2.2rem;
+        .header h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3rem;
+            font-weight: 800;
             margin-bottom: 10px;
+            letter-spacing: -1px;
         }
 
-        h2 {
-            color: var(--primary-color);
-            font-size: 1.5rem;
-            margin-top: 30px;
-            border-bottom: 2px solid #E0E6ED;
-            padding-bottom: 8px;
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
         }
 
-        p, ul, li {
-            font-size: 1.05rem;
-            color: #4A5568;
-        }
-
-        ul {
-            padding-left: 20px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        a {
-            color: var(--primary-color);
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
+        /* Main Content Card */
+        .container {
+            max-width: 900px;
+            margin: -60px auto 50px;
+            background: var(--white);
+            border-radius: 20px;
+            padding: 50px 60px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            position: relative;
         }
 
         .last-updated {
-            font-size: 0.9rem;
-            color: #718096;
-            font-style: italic;
-            margin-bottom: 30px;
+            display: inline-block;
+            background: #EDF2F7;
+            color: var(--text-muted);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 40px;
         }
 
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-blue);
+            font-size: 1.6rem;
+            margin-top: 40px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Decorative line next to headings */
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 24px;
+            background-color: var(--accent-color);
+            margin-right: 12px;
+            border-radius: 4px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            font-size: 1.05rem;
+        }
+
+        ul {
+            margin-bottom: 24px;
+            padding-left: 0;
+            list-style: none;
+        }
+
+        li {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 12px;
+            font-size: 1.05rem;
+        }
+
+        /* Custom Bullet Points */
+        li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 2px;
+            color: #4CAF50;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        strong {
+            color: #1A202C;
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--secondary-blue);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--primary-blue);
+            text-decoration: underline;
+        }
+
+        /* Callout Box for Deletion */
+        .deletion-box {
+            background-color: #FFF3E0;
+            border-left: 4px solid var(--accent-color);
+            padding: 20px;
+            border-radius: 0 12px 12px 0;
+            margin: 24px 0;
+        }
+
+        /* Contact Section */
+        .contact-card {
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 16px;
+            padding: 24px;
+            margin-top: 20px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Responsiveness */
         @media (max-width: 768px) {
-            .container {
-                margin: 20px;
-                padding: 20px;
+            .header {
+                padding: 60px 20px 80px;
             }
-            h1 {
-                font-size: 1.8rem;
+            .header h1 {
+                font-size: 2.2rem;
+            }
+            .container {
+                margin: -40px 16px 40px;
+                padding: 30px 20px;
+            }
+            h2 {
+                font-size: 1.4rem;
+            }
+            li {
+                font-size: 1rem;
             }
         }
     </style>
 </head>
 <body>
 
-<div class="container">
-    <h1>Privacy Policy</h1>
-    <div class="last-updated">Last updated: May 13, 2026</div>
+    <header class="header">
+        <h1>Privacy Policy</h1>
+        <p>Transparent data practices for the PTA Connect Institutional App.</p>
+    </header>
 
-    <p>This privacy policy applies to the <strong>PTA Connect</strong> app (hereby referred to as "Application") for mobile devices that was created by <strong>[Your Developer/Organization Name]</strong> as a Free service. This service is provided "AS IS" and is intended for use by the students, parents, faculty, and administration of Rajiv Gandhi Institute of Technology (RIT), Kottayam.</p>
+    <main class="container">
+        <div class="last-updated">Last Updated: May 13, 2026</div>
 
-    <h2>1. Information Collection and Use</h2>
-    <p>For a better experience while using our Service, we may require you to provide us with certain personally identifiable information. The information that we request is retained on your device and securely stored on our cloud servers.</p>
-    <ul>
-        <li><strong>Personal Information:</strong> Name, Email address, Phone number, and Admission number.</li>
-        <li><strong>Academic Information:</strong> Student attendance, internal marks, and university results.</li>
-        <li><strong>Communication Data:</strong> Chat messages exchanged between parents and faculty mentors.</li>
-        <li><strong>Media:</strong> Profile pictures and document attachments uploaded within the app.</li>
-    </ul>
-    <p>This data is strictly used to facilitate academic monitoring, grievance redressal, and transparent communication between the college administration, faculty, and parents.</p>
+        <p>This privacy policy applies to the <strong>PTA Connect</strong> app (hereby referred to as "Application") for mobile devices that was created by <strong>RAJIV GANDHI INSTITUTE OF TECHNOLOGY, KOTTAYAM</strong> as a Free service. This service is provided "AS IS" and is strictly intended for use by the students, parents, faculty, and administration of Rajiv Gandhi Institute of Technology (RIT), Kottayam.</p>
 
-    <h2>2. Third-Party Services</h2>
-    <p>The Application uses third-party services that may collect information used to identify you. Below are the links to the privacy policies of third-party service providers used by the Application:</p>
-    <ul>
-        <li><a href="https://policies.google.com/privacy" target="_blank">Google Play Services</a></li>
-        <li><a href="https://firebase.google.com/support/privacy" target="_blank">Google Analytics for Firebase</a></li>
-        <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Authentication & Cloud Firestore</a></li>
-    </ul>
+        <h2>1. Information Collection and Use</h2>
+        <p>To provide a seamless digital ecosystem for parents and faculty, our Service requires certain personally identifiable and academic information. This information is securely retained on our cloud servers.</p>
+        <ul>
+            <li><strong>Personal Information:</strong> Parent/Guardian Names, Email addresses, Phone numbers, and Student Admission numbers.</li>
+            <li><strong>Academic Information:</strong> Student attendance logs, internal examination marks, and university results.</li>
+            <li><strong>Communication Data:</strong> Secure chat messages exchanged between parents and faculty mentors.</li>
+            <li><strong>Media & Documents:</strong> Profile pictures, medical/leave certificates, and document attachments uploaded within the app.</li>
+        </ul>
+        <p>This data is utilized exclusively to facilitate academic monitoring, grievance redressal, institutional announcements, and transparent communication within the college.</p>
 
-    <h2>3. Log Data</h2>
-    <p>Whenever you use our Service, in a case of an error in the app, we collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol ("IP") address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.</p>
+        <h2>2. Third-Party Services</h2>
+        <p>The Application relies on trusted third-party infrastructure to function securely. Below are the privacy policies of the service providers we utilize:</p>
+        <ul>
+            <li><a href="https://policies.google.com/privacy" target="_blank">Google Play Services</a></li>
+            <li><a href="https://firebase.google.com/support/privacy" target="_blank">Google Analytics for Firebase</a></li>
+            <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Authentication, Cloud Firestore & Storage</a></li>
+        </ul>
 
-    <h2>4. Security</h2>
-    <p>We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it (such as Firebase's built-in robust security rules and OTP-based authentication). But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.</p>
+        <h2>3. Log Data and Analytics</h2>
+        <p>Whenever you use our Service, in the event of an application crash or error, we collect data and information (through third-party products) on your device called Log Data. This may include your device Internet Protocol ("IP") address, device name, operating system version, the configuration of the app, and the time and date of your use. This helps us squash bugs and improve app stability.</p>
 
-    <h2>5. Data Retention and Deletion Policy</h2>
-    <p>We retain your personal and academic data only for as long as the student is enrolled at the institution, or as legally required by institutional guidelines. </p>
-    <p><strong>How to request data deletion:</strong><br>
-    If you wish to delete your account, chat history, or any personal data associated with your phone number/email, you can request data deletion by contacting the college administration or emailing us directly at <strong>[Insert Contact Email Here]</strong>. Upon verification of your identity, your data will be securely removed from our active databases within 30 days.</p>
+        <h2>4. Data Security</h2>
+        <p>We deeply value your trust in providing your Personal Information. We protect it using commercially acceptable enterprise security measures, including <strong>OTP-based authentication</strong>, hashed passwords, and <strong>Firebase robust security rules</strong> that prevent unauthorized data access. However, please remember that no method of transmission over the internet or electronic storage is 100% secure.</p>
 
-    <h2>6. Changes to This Privacy Policy</h2>
-    <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+        <h2>5. Data Retention and Deletion Policy</h2>
+        <p>We retain your personal, academic, and chat data only for as long as the student is enrolled at RIT Kottayam, or as mandated by official institutional guidelines.</p>
+        
+        <div class="deletion-box">
+            <strong>How to request data deletion:</strong><br>
+            If you wish to revoke access or delete your account, chat history, or personal phone number mappings from our database, you may submit a formal request. Upon verification of your identity with the college office, your data will be securely and permanently wiped from our active databases within 30 days. <br><br>
+            To request deletion, please contact us directly at: <a href="mailto:24mp2302@rit.ac.in">24mp2302@rit.ac.in</a>.
+        </div>
 
-    <h2>7. Contact Us</h2>
-    <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
-    <p>
-        <strong>Email:</strong> [Insert Contact Email Here]<br>
-        <strong>Address:</strong> Rajiv Gandhi Institute of Technology, Pampady, Kottayam, Kerala - 686501
-    </p>
-</div>
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy periodically to reflect new features or security updates. You are advised to review this page occasionally for any changes. We will notify you of any major changes by updating the "Last Updated" date at the top of this page.</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions, concerns, or suggestions regarding this Privacy Policy or your data, please reach out to the institutional admin team:</p>
+        
+        <div class="contact-card">
+            <strong>Developer/Organization:</strong> RAJIV GANDHI INSTITUTE OF TECHNOLOGY, KOTTAYAM<br>
+            <strong>Email:</strong> <a href="mailto:24mp2302@rit.ac.in">24mp2302@rit.ac.in</a><br>
+            <strong>Address:</strong> Rajiv Gandhi Institute of Technology, Pampady, Kottayam, Kerala - 686501
+        </div>
+    </main>
+
+    <footer class="footer">
+        &copy; 2026 Rajiv Gandhi Institute of Technology, Kottayam. All Rights Reserved.
+    </footer>
 
 </body>
 </html>
